@@ -1,0 +1,219 @@
+﻿2026-11-11T08:13:04.3427548Z Current runner version: '2.338.2'
+2026-11-11T08:13:04.3478999Z ##[group]Runner Image Provisioner
+2026-11-11T08:13:04.3480055Z Hosted Compute Agent
+2026-11-11T08:13:04.3501266Z Version: 20261028.624
+2026-11-11T08:13:04.3502167Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-11T08:13:04.3503066Z Build Date: 2026-10-28T21:51:42Z
+2026-11-11T08:13:04.3503960Z Worker ID: {d6ec59f0-4180-4273-bfdd-1b15a27a361d}
+2026-11-11T08:13:04.3505422Z Region: eastus
+2026-11-11T08:13:04.3506079Z Cloud: Azure
+2026-11-11T08:13:04.3506696Z ##[endgroup]
+2026-11-11T08:13:04.3508622Z ##[group]Operating System
+2026-11-11T08:13:04.3509367Z Ubuntu
+2026-11-11T08:13:04.3510075Z 26.04.1
+2026-11-11T08:13:04.3510840Z LTS
+2026-11-11T08:13:04.3511434Z ##[endgroup]
+2026-11-11T08:13:04.3512169Z ##[group]Runner Image
+2026-11-11T08:13:04.3512945Z Image: ubuntu-26.04
+2026-11-11T08:13:04.3513683Z Version: 20261101.186.1
+2026-11-11T08:13:04.3515331Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261101.186/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-11T08:13:04.3517545Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261101.186
+2026-11-11T08:13:04.3518765Z ##[endgroup]
+2026-11-11T08:13:04.3520197Z ##[group]GITHUB_TOKEN Permissions
+2026-11-11T08:13:04.3543392Z Contents: read
+2026-11-11T08:13:04.3544106Z Metadata: read
+2026-11-11T08:13:04.3544912Z ##[endgroup]
+2026-11-11T08:13:04.3547612Z Secret source: Actions
+2026-11-11T08:13:04.3548871Z Cache mode: write
+2026-11-11T08:13:04.3550024Z Prepare workflow directory
+2026-11-11T08:13:04.4238806Z Prepare all required actions
+2026-11-11T08:13:04.4296474Z Getting action download info
+2026-11-11T08:13:04.5977635Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-11T08:13:04.7173955Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-11T08:13:04.9668811Z Complete job name: admin
+2026-11-11T08:13:05.0513073Z ##[group]Run actions/checkout@v4
+2026-11-11T08:13:05.0513777Z with:
+2026-11-11T08:13:05.0514172Z   repository: kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:13:05.0517887Z   token: ***
+2026-11-11T08:13:05.0518392Z   ssh-strict: true
+2026-11-11T08:13:05.0518912Z   ssh-user: git
+2026-11-11T08:13:05.0519427Z   persist-credentials: true
+2026-11-11T08:13:05.0519978Z   clean: true
+2026-11-11T08:13:05.0520607Z   sparse-checkout-cone-mode: true
+2026-11-11T08:13:05.0521205Z   fetch-depth: 1
+2026-11-11T08:13:05.0521675Z   fetch-tags: false
+2026-11-11T08:13:05.0522238Z   show-progress: true
+2026-11-11T08:13:05.0522807Z   lfs: false
+2026-11-11T08:13:05.0523318Z   submodules: false
+2026-11-11T08:13:05.0523845Z   set-safe-directory: true
+2026-11-11T08:13:05.0524433Z   allow-unsafe-pr-checkout: false
+2026-11-11T08:13:05.0525405Z env:
+2026-11-11T08:13:05.0525891Z   CI: true
+2026-11-11T08:13:05.0526392Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:05.0527030Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:05.0527643Z ##[endgroup]
+2026-11-11T08:13:05.2737328Z Syncing repository: kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:13:05.2858686Z ##[group]Getting Git version info
+2026-11-11T08:13:05.2860401Z Working directory is '/home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER'
+2026-11-11T08:13:05.2862092Z [command]/usr/bin/git version
+2026-11-11T08:13:05.2862775Z git version 2.56.0
+2026-11-11T08:13:05.2865105Z ##[endgroup]
+2026-11-11T08:13:05.2870997Z Temporarily overriding HOME='/home/runner/work/_temp/8eac3f78-6c0e-46f7-90d6-92735daa0301' before making global git config changes
+2026-11-11T08:13:05.2872928Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T08:13:05.2874481Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:13:05.3988218Z Deleting the contents of '/home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER'
+2026-11-11T08:13:05.3990025Z ##[group]Initializing the repository
+2026-11-11T08:13:05.3991315Z [command]/usr/bin/git init /home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:13:05.3993282Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-11T08:13:05.3994939Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-11T08:13:05.3996504Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-11T08:13:05.3997822Z hint: call:
+2026-11-11T08:13:05.3998416Z hint:
+2026-11-11T08:13:05.3999144Z hint: 	git config --global init.defaultBranch <name>
+2026-11-11T08:13:05.4000044Z hint:
+2026-11-11T08:13:05.4001270Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-11T08:13:05.4002845Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-11T08:13:05.4003985Z hint:
+2026-11-11T08:13:05.4004604Z hint: 	git branch -m <name>
+2026-11-11T08:13:05.4005270Z hint:
+2026-11-11T08:13:05.4006225Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-11T08:13:05.4008009Z Initialized empty Git repository in /home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER/.git/
+2026-11-11T08:13:05.4013323Z [command]/usr/bin/git remote add origin https://github.com/kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:13:05.4024161Z ##[endgroup]
+2026-11-11T08:13:05.4025250Z ##[group]Disabling automatic garbage collection
+2026-11-11T08:13:05.4026662Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-11T08:13:05.4029859Z ##[endgroup]
+2026-11-11T08:13:05.4031423Z ##[group]Setting up auth
+2026-11-11T08:13:05.4051365Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T08:13:05.4088315Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T08:13:05.4174899Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T08:13:05.4283055Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T08:13:05.4544944Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T08:13:05.4593278Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T08:13:05.4864841Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-11T08:13:05.4912911Z ##[endgroup]
+2026-11-11T08:13:05.4914251Z ##[group]Fetching the repository
+2026-11-11T08:13:05.4918633Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9d0d14892c12e9ae3cbce1558b81f0a25d2f6d78:refs/remotes/origin/main
+2026-11-11T08:13:09.9750977Z From https://github.com/kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:13:09.9772929Z  * [new ref]         9d0d14892c12e9ae3cbce1558b81f0a25d2f6d78 -> origin/main
+2026-11-11T08:13:09.9776772Z ##[endgroup]
+2026-11-11T08:13:09.9777889Z ##[group]Determining the checkout info
+2026-11-11T08:13:09.9779045Z ##[endgroup]
+2026-11-11T08:13:09.9779832Z [command]/usr/bin/git sparse-checkout disable
+2026-11-11T08:13:10.1205869Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-11T08:13:10.1663554Z ##[group]Checking out the ref
+2026-11-11T08:13:10.1665128Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-11T08:13:10.3780787Z Switched to a new branch 'main'
+2026-11-11T08:13:10.3782002Z branch 'main' set up to track 'origin/main'.
+2026-11-11T08:13:10.3795188Z ##[endgroup]
+2026-11-11T08:13:10.3844935Z [command]/usr/bin/git log -1 --format=%H
+2026-11-11T08:13:10.3874486Z 9d0d14892c12e9ae3cbce1558b81f0a25d2f6d78
+2026-11-11T08:13:10.4772705Z ##[group]Run actions/setup-node@v4
+2026-11-11T08:13:10.4773050Z with:
+2026-11-11T08:13:10.4773260Z   node-version: 24
+2026-11-11T08:13:10.4773658Z   always-auth: false
+2026-11-11T08:13:10.4773895Z   check-latest: false
+2026-11-11T08:13:10.4775948Z   token: ***
+2026-11-11T08:13:10.4776154Z env:
+2026-11-11T08:13:10.4776339Z   CI: true
+2026-11-11T08:13:10.4776554Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:10.4776825Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:10.4777074Z ##[endgroup]
+2026-11-11T08:13:10.6121128Z (node:2087) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T08:13:10.6123047Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T08:13:10.6129143Z Found in cache @ /opt/hostedtoolcache/node/24.22.2/x64
+2026-11-11T08:13:10.6130206Z ##[group]Environment details
+2026-11-11T08:13:11.2501754Z node: v24.22.2
+2026-11-11T08:13:11.2522498Z npm: 11.19.1
+2026-11-11T08:13:11.2528562Z yarn: 1.22.22
+2026-11-11T08:13:11.2530198Z ##[endgroup]
+2026-11-11T08:13:11.2779261Z ##[group]Run npm ci --ignore-scripts
+2026-11-11T08:13:11.2779657Z [36;1mnpm ci --ignore-scripts[0m
+2026-11-11T08:13:11.2836832Z shell: /usr/bin/bash -e {0}
+2026-11-11T08:13:11.2837109Z env:
+2026-11-11T08:13:11.2837293Z   CI: true
+2026-11-11T08:13:11.2837481Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:11.2837711Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:11.2837917Z ##[endgroup]
+2026-11-11T08:13:13.3504188Z 
+2026-11-11T08:13:13.3528991Z added 27 packages, and audited 28 packages in 2s
+2026-11-11T08:13:13.3533448Z 
+2026-11-11T08:13:13.3541439Z 6 packages are looking for funding
+2026-11-11T08:13:13.3542081Z   run `npm fund` for details
+2026-11-11T08:13:13.3542449Z 
+2026-11-11T08:13:13.3542731Z found 0 vulnerabilities
+2026-11-11T08:13:13.3925483Z ##[group]Run npm test
+2026-11-11T08:13:13.3925735Z [36;1mnpm test[0m
+2026-11-11T08:13:13.3972499Z shell: /usr/bin/bash -e {0}
+2026-11-11T08:13:13.3972735Z env:
+2026-11-11T08:13:13.3972902Z   CI: true
+2026-11-11T08:13:13.3973079Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:13.3973329Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:13.3973555Z ##[endgroup]
+2026-11-11T08:13:13.5007001Z 
+2026-11-11T08:13:13.5007599Z > ottovo-admin@0.2.0 test
+2026-11-11T08:13:13.5008402Z > node --experimental-strip-types --test test/*.test.ts
+2026-11-11T08:13:13.5008880Z 
+2026-11-11T08:13:13.7653016Z ✔ support never receives asset-review routes (1.522994ms)
+2026-11-11T08:13:13.7691959Z ✔ maker cannot navigate to final approval (0.17482ms)
+2026-11-11T08:13:13.8768040Z ✔ timeline rejects off-slot, repeated, unordered and invalid times (2.098961ms)
+2026-11-11T08:13:13.8794285Z ✔ preview rejects external and protocol-relative sources (0.299916ms)
+2026-11-11T08:13:13.8954494Z ℹ tests 4
+2026-11-11T08:13:13.8956351Z ℹ suites 0
+2026-11-11T08:13:13.8957553Z ℹ pass 4
+2026-11-11T08:13:13.8958466Z ℹ fail 0
+2026-11-11T08:13:13.8959075Z ℹ cancelled 0
+2026-11-11T08:13:13.8964155Z ℹ skipped 0
+2026-11-11T08:13:13.8964779Z ℹ todo 0
+2026-11-11T08:13:13.8965491Z ℹ duration_ms 344.923538
+2026-11-11T08:13:13.9112331Z ##[group]Run npm run build
+2026-11-11T08:13:13.9112599Z [36;1mnpm run build[0m
+2026-11-11T08:13:13.9156918Z shell: /usr/bin/bash -e {0}
+2026-11-11T08:13:13.9157134Z env:
+2026-11-11T08:13:13.9157302Z   CI: true
+2026-11-11T08:13:13.9157472Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:13.9157692Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:13.9157895Z ##[endgroup]
+2026-11-11T08:13:14.0036076Z 
+2026-11-11T08:13:14.0036683Z > ottovo-admin@0.2.0 build
+2026-11-11T08:13:14.0037451Z > tsc --noEmit && vite build
+2026-11-11T08:13:14.0037992Z 
+2026-11-11T08:13:18.4161544Z [36mvite v7.3.7 [32mbuilding client environment for production...[36m[39m
+2026-11-11T08:13:18.4676826Z transforming...
+2026-11-11T08:13:18.4983074Z [33mnode_modules/react-router/dist/development/index.mjs (11:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-router/dist/development/index.mjs" was ignored.[39m
+2026-11-11T08:13:18.5363286Z [33mnode_modules/react-router/dist/development/dom-export.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-router/dist/development/dom-export.mjs" was ignored.[39m
+2026-11-11T08:13:19.5968098Z [32m✓[39m 43 modules transformed.
+2026-11-11T08:13:19.7426757Z rendering chunks...
+2026-11-11T08:13:19.7491641Z computing gzip size...
+2026-11-11T08:13:19.7884967Z [2mdist/[22m[32mindex.html                 [39m[1m[2m  0.42 kB[22m[1m[22m[2m │ gzip:  0.32 kB[22m
+2026-11-11T08:13:19.7886471Z [2mdist/[22m[2massets/[22m[35mindex-DH_zWDXs.css  [39m[1m[2m  3.23 kB[22m[1m[22m[2m │ gzip:  1.31 kB[22m
+2026-11-11T08:13:19.7887789Z [2mdist/[22m[2massets/[22m[36mindex-h9VQkMQV.js   [39m[1m[2m272.18 kB[22m[1m[22m[2m │ gzip: 87.65 kB[22m
+2026-11-11T08:13:19.7888572Z [32m✓ built in 1.35s[39m
+2026-11-11T08:13:19.8308403Z ##[group]Run npm audit --audit-level=high
+2026-11-11T08:13:19.8308699Z [36;1mnpm audit --audit-level=high[0m
+2026-11-11T08:13:19.8357235Z shell: /usr/bin/bash -e {0}
+2026-11-11T08:13:19.8357458Z env:
+2026-11-11T08:13:19.8357662Z   CI: true
+2026-11-11T08:13:19.8357839Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:19.8358058Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:13:19.8358260Z ##[endgroup]
+2026-11-11T08:13:20.2212820Z found 0 vulnerabilities
+2026-11-11T08:13:20.2379993Z Post job cleanup.
+2026-11-11T08:13:20.3538372Z (node:2220) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T08:13:20.3551208Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T08:13:20.3977579Z Post job cleanup.
+2026-11-11T08:13:20.4888821Z [command]/usr/bin/git version
+2026-11-11T08:13:20.4928258Z git version 2.56.0
+2026-11-11T08:13:20.4996863Z Temporarily overriding HOME='/home/runner/work/_temp/e3977fcc-9309-4c7d-a1a0-7fbb9b81f350' before making global git config changes
+2026-11-11T08:13:20.4997934Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T08:13:20.4998774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:13:20.5073652Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T08:13:20.5125236Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T08:13:20.5595461Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T08:13:20.5662655Z http.https://github.com/.extraheader
+2026-11-11T08:13:20.5696749Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-11T08:13:20.5761685Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T08:13:20.6036879Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T08:13:20.6069760Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T08:13:20.6507410Z Cleaning up orphan processes
+2026-11-11T08:13:20.6848859Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

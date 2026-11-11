@@ -2,7 +2,7 @@
 
 2026-11-09。本次新增原生AR静态联调页与两端适配，详见 [AR原生联调说明](docs/AR_NATIVE_V0.3.md)。此前V0.2把已确认的“真实厨房场景＋立体 IP 融入”视觉落到可运行页面，并补齐 10–15 秒生活视频的上传、审核发布、按时段播放链路。V0.1 仅有领域代码和接口契约；本版已有 Flutter 页面入口与 React 视频管理后台。
 
-这是 M0 增量评审版，尚不具备完整 32 页 APP 的生产发布条件。短信、NFC 硬件和正式管理员 MFA/OIDC 仍未接通；原生AR仅接入内置样例，iOS编译与两端真机尚未验收；相关入口保持明确提示或服务端关闭。
+这是 M0 增量评审版，尚不具备完整 32 页 APP 的生产发布条件。短信、NFC 硬件和正式管理员 MFA/OIDC 仍未接通；原生AR仅接入内置样例，iOS无签名云编译已通过，两端真机尚未验收；相关入口保持明确提示或服务端关闭。
 
 ## 开发语言
 
@@ -39,6 +39,8 @@ AR 复用 `client/lib/ar/` 的适配契约，新增视图隔离的Kotlin/Swift�
 
 源码包含后端集成测试、Flutter 导航及播放器测试、后台权限与输入测试、浏览器联调脚本和 CI。V0.2历史记录为70项自动化测试通过（后端 50、Flutter 16、后台 4），Flutter 静态分析及 Web release 构建、后台构建通过。浏览器上传、预览、返回、发布、下架及播放器生命周期已有V0.2范围的实测记录。详见 [V0.2测试记录](docs/TEST_RESULTS_V0.2.json)、[测试矩阵](docs/TEST_MATRIX_V0.2.md) 和 [安全审查](docs/SECURITY_REVIEW_V0.2.md)；未运行的检查单独列出。
 
-V0.3本次77项测试通过；Android ARM64调试包构建与签名校验通过，Lint为0错误、2项待复核提示，iOS与两端真机尚未验收。复跑与安全范围见 [验证记录](docs/TEST_MATRIX_V0.3.md) 和 [安全审查](docs/SECURITY_REVIEW_V0.3.md)。
+V0.3本次77项测试通过；Android ARM64调试包构建与签名校验通过，Lint为0错误、2项待复核提示，iOS无签名云编译已通过，两端真机尚未验收。复跑与安全范围见 [验证记录](docs/TEST_MATRIX_V0.3.md) 和 [安全审查](docs/SECURITY_REVIEW_V0.3.md)。
 
 尚需正式短信与 NFC 协议、管理员 MFA/OIDC、真实 SKU/GLB/USDZ 及量测资产、原生AR正式资产发布链路、Android/iOS正式签名与真机验收。生产后台在 MFA/OIDC 接通前由服务端返回 503；不能把开发令牌登录用于正式运营。既有 11 张 `design/mockups/` 是历史参考稿，当前界面以本次已确认首页方向与实际代码为准。
+
+云端补充验证与日志见 [CLOUD_BUILD_V0.3.md](docs/CLOUD_BUILD_V0.3.md)。无签名 Runner.app 构建成功不代表已签名安装、TestFlight 或真机 AR 验收。

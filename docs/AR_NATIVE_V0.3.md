@@ -41,10 +41,10 @@ cd android
 ./gradlew :app:testDebugUnitTest
 ```
 
-Android 使用 JDK21、Android SDK36、NDK28.2.13676358；SceneView固定2.3.4（View API维护版本）。iOS最低15，需在Mac/Xcode完成构建、签名与实体iPhone验收。此环境不具备Xcode/iPhone，不声称已通过iOS编译。
+Android 使用 JDK21、Android SDK36、NDK28.2.13676358；SceneView固定2.3.4（View API维护版本）。iOS最低15，需在Mac/Xcode完成构建、签名与实体iPhone验收。补充验证：GitHub macOS/Xcode 26.6 已完成无签名 iOS debug 编译（启用 AR 样例），实体 iPhone 验收仍待完成。详见 CLOUD_BUILD_V0.3.md。
 
 离线资产检查：安装 `usd-core trimesh numpy Pillow`，在工程根运行 `python scripts/check_ar_assets.py`。需要重新转换时运行 `python scripts/convert_ar_samples.py`，然后再检查并重新审核hash。转换工具依赖属于离线制作环境，不进入服务端在线上传接口。
 
 ## 必须完成的真机验收
 
-两端均验证：尺寸标尺对照、真实光照与材质、放置/旋转/换款、弱纹理/反光台面、跟踪丢失与重扫、权限拒绝/系统撤销、锁屏/来电/后台/返回、连续10分钟内存与温升。iOS构建及全部真机项仍待完成。无这些证据，不发布“1:1精确贴合”“全机型支持”结论。
+两端均验证：尺寸标尺对照、真实光照与材质、放置/旋转/换款、弱纹理/反光台面、跟踪丢失与重扫、权限拒绝/系统撤销、锁屏/来电/后台/返回、连续10分钟内存与温升。iOS无签名编译已通过；签名安装及全部真机项仍待完成。无这些证据，不发布“1:1精确贴合”“全机型支持”结论。

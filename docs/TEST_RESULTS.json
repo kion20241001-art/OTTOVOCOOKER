@@ -22,9 +22,9 @@
     "asset_contract": "2 samples passed including pot body 280x150x280mm and base195mm",
     "openapi": "3.0.3 valid, 55 paths",
     "manual_browser": "blocked by supported preview browser security policy; no workaround attempted",
-    "ios_compile": "not run: no macOS/Xcode",
+    "ios_compile": "passed: GitHub macOS, Xcode26.6, unsigned debug",
     "native_device_tests": "not run: no physical devices",
-    "ci_native_jobs": "added but not executed in remote CI"
+    "ci_native_jobs": "both iOS and Android passed in remote CI"
   },
   "security": {
     "bandit": {
@@ -57,5 +57,25 @@
     "sha256": "1e9271d156c788e2208a9c2a10366d2e7702cf13b50cf89db3fa8bc1172130b1"
   },
   "size_decision": "Approximate test: nominal inner28cm accepted as outer280mm; not production metrology",
-  "animations": "No skeleton or animation in supplied IP. Static only; later animation assets not included."
+  "animations": "No skeleton or animation in supplied IP. Static only; later animation assets not included.",
+  "cloud_verification": {
+    "repository": "https://github.com/kion20241001-art/OTTOVOCOOKER",
+    "first_run": 42985273944,
+    "first_commit": "9d0d14892c12e9ae3cbce1558b81f0a25d2f6d78",
+    "ios_compile": "passed: unsigned debug Runner.app, ENABLE_AR_SAMPLES=true",
+    "xcode": "26.6 (17F113)",
+    "flutter": "3.47.9",
+    "dart": "3.13.7",
+    "backend_tests": 50,
+    "flutter_tests": 22,
+    "admin_tests": 4,
+    "initial_android_failure": "obsolete SDK tools package in setup action; follow-up uses platform-tools only",
+    "physical_device_tests": "not run",
+    "signed_ipa": "not built",
+    "verified_commit": "ece0e521e62addcde938449a4cb30625007eacbc",
+    "successful_run": 42985567549,
+    "all_six_jobs": "success",
+    "android_apk": "passed: debug with AR samples enabled",
+    "android_native_unit_tests": "passed"
+  }
 }

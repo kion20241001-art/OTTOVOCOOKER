@@ -15,7 +15,8 @@
 | Android Lint | 0错误、2提示 | android-lint-v0.3.txt |
 | GLB/USDZ资产 | 两项通过 | ar-assets-check.txt / AR_ASSET_PROVENANCE.json |
 | OpenAPI | 3.0.3有效，55条路径 | contract-check-v0.3.txt |
-| iOS编译 / 两端真机 | **未运行** | 无Mac/Xcode或实体手机 |
+| iOS无签名编译 | **通过** | GitHub macOS / Xcode26.6；见 CLOUD_BUILD_V0.3.md |
+| 两端真机 | **未运行** | 无实体手机，编译成功不替代AR效果验收 |
 | 本轮浏览器视觉验收 | **受环境策略阻止** | 支持的预览路径被浏览器拒绝，没有绕过 |
 
 ## 页面与错误流程
@@ -38,4 +39,4 @@
 
 `OTTOVOCOOKER_AR_Review_V0.3_arm64.apk`：Android API24及以上的ARM64调试包，版本0.3.0/code2001。需要设备正常提供ARCore与相机权限；未做实体安装、商店审核或生产签名。无AR能力时提示不可用。厨房菜单的“开始试摆 → 试摆28cm联调样例”可在未登录时进入静态样例。
 
-SHA-256与字节数见 `TEST_RESULTS.json`。相机尺寸、材质、长时间温升、权限撤销/系统中断及实际返回行为，按 `AR_NATIVE_V0.3.md` 的真机清单继续验收。CI已加入Android/iOS编译和资产检查任务，但本轮没有远程执行这些CI任务。
+SHA-256与字节数见 `TEST_RESULTS.json`。相机尺寸、材质、长时间温升、权限撤销/系统中断及实际返回行为，按 `AR_NATIVE_V0.3.md` 的真机清单继续验收。CI已远程执行，补充记录见 CLOUD_BUILD_V0.3.md；两端真机仍待验收。
