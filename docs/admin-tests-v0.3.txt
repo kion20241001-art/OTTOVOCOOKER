@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> ottovo-admin@0.2.0 test
+> node --experimental-strip-types --test test/*.test.ts
+
+✔ support never receives asset-review routes (1.737773ms)
+✔ maker cannot navigate to final approval (0.165941ms)
+✔ timeline rejects off-slot, repeated, unordered and invalid times (2.094761ms)
+✔ preview rejects external and protocol-relative sources (0.331831ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 164.482551

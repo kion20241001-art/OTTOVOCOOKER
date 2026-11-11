@@ -1,0 +1,18 @@
+00:00 +0: loading /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/platform_disposal_test.dart
+00:00 +0: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/placement_policy_test.dart: A06 pinch never changes cookware scale and scaled ancestors fail
+00:00 +1: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: catalog decodes Chinese product names
+00:00 +2: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: catalog decodes Chinese product names
+00:00 +3: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/placement_policy_test.dart: Return whitelist rejects external URL and keeps NFC an action
+00:00 +4: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: clock interval uses server time and media URI is same-origin
+00:00 +5: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: clock interval uses server time and media URI is same-origin
+00:00 +6: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: scene detail keeps refreshing across life slots
+00:00 +7: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: scene detail keeps refreshing across life slots
+00:01 +8: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: scene detail keeps refreshing across life slots
+00:01 +9: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/scene_player_test.dart: muted loop, route coverage, lifecycle, clip replacement and disposal
+00:01 +10: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: approved home has real controls and no forced login
+00:01 +11: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: NFC action and Android back preserve source tab
+00:01 +12: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: trial chooser can return without asset or camera
+00:02 +13: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: guide, scene detail, shop and modal close correctly
+00:02 +14: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: offline fallback remains navigable
+00:02 +15: /workspace/scratch/cc6339c8b93e/ottovocooker_v0.2/ottovocooker/client/test/navigation_test.dart: compact screen has no overflow
+00:03 +16: All tests passed!

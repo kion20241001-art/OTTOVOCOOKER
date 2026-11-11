@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-08",
+  "status": "passed_for_recorded_scope",
+  "method": "CUA browser interaction with actual components and disposable local services",
+  "checks": [
+    "后台组件连接真实本地API、PostgreSQL和FFmpeg，12秒MP4上传校验成功并进入待审核",
+    "含HTML标题按文本显示，table内图片节点数为0",
+    "制作者不显示自审发布按钮",
+    "预览视频浏览器实际解码：duration=12、loop=true，点击后paused=false",
+    "浏览器返回恢复视频列表",
+    "页面返回链接恢复视频列表，video元素数为0",
+    "审核者不显示上传按钮",
+    "另一名审核者发布成功，原同槽已发布片段自动下架",
+    "Flutter真实视频静音循环：duration=12、loop=true、muted=true、paused=false",
+    "NFC引导覆盖首页后，已有video为paused=true",
+    "返回及打开生活详情时，首页暂停、详情播放器播放",
+    "详情声音按钮切换为muted=false",
+    "退出详情后仅剩一个静音播放的首页video",
+    "审核下架成功；刷新用户端后恢复已确认风格的厨房封面",
+    "前一轮浏览器已验证首页试摆空状态、介绍页、NFC引导和返回"
+  ],
+  "fixtures": {
+    "video_seconds": 12,
+    "video_size": [
+      270,
+      480
+    ],
+    "database": "temporary",
+    "admin_component_session": "runtime-generated maker/reviewer test sessions; server authorization retained"
+  },
+  "limitations": [
+    "后台使用组件预置测试身份；未验收正式管理员登录/MFA",
+    "本次浏览器为桌面Chrome收窄显示；390x844和320x640另由Flutter Widget测试",
+    "独立Playwright全流程脚本因本环境AF_UNIX浏览器启动限制未完成，以本记录的浏览器组件及前端实测补充",
+    "无Android/iOS真机、原生AR/NFC或全32页验收"
+  ],
+  "observed_console": "未观察到应用异常；环境有扩展元数据错误及CPU绘制回退警告，不将它们记成应用异常"
+}
