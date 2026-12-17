@@ -1,0 +1,17 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1168,
+      "pix_fmt": "yuv420p"
+    }
+  ],
+  "format": {
+    "duration": "6.041667",
+    "size": "449309"
+  },
+  "source_sha256": "7382d89c52e2ee4ecc482bf842f0ddc2942712ea8b577399f6355f1fc8e5f904",
+  "bundled_sha256": "17327cca81c712f80f49d13012777efc1361319881afd2fdd6e1842bf53cc4c5"
+}

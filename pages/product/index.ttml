@@ -1,0 +1,15 @@
+<view class="landing">
+  <image class="landing-photo" src="/assets/landing-kitchen.jpg" mode="aspectFill" />
+  <view class="landing-shade"></view>
+  <view class="brand-signature">传承爱的味道</view>
+  <view class="landing-copy">
+    <view class="landing-brand">OTTOVO</view>
+    <view class="landing-title">{{product.name}}</view>
+    <view class="landing-subtitle">看看它放在你家厨房的样子</view>
+  </view>
+  <view class="landing-actions">
+    <button class="ui-button ui-primary landing-start" bindtap="start" disabled="{{opening}}">开启实时试摆</button>
+    <view class="landing-privacy">厨房画面仅在设备中处理，不会上传</view>
+    <button class="ui-text-button landing-demo" bindtap="demo" disabled="{{opening}}">先看看演示<image src="/assets/icons/arrow-right-ink.svg" class="ui-icon" /></button>
+  </view>
+</view>

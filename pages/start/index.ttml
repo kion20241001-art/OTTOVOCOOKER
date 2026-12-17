@@ -1,0 +1,46 @@
+<view class="start">
+  <view class="startup-stage">
+    <view
+      class="startup-media"
+      style="width:{{mediaWidth}}px;height:{{mediaHeight}}px"
+    >
+      <image
+        class="startup-poster"
+        src="/assets/startup-poster.jpg"
+        mode="aspectFit"
+      />
+      <video
+        tt:if="{{videoSrc ? (pageVisible ? !videoFailed : false) : false}}"
+        id="startup-video"
+        class="startup-video"
+        src="{{videoSrc}}"
+        autoplay="{{true}}"
+        loop="{{true}}"
+        muted="{{true}}"
+        controls="{{false}}"
+        show-play-btn="{{false}}"
+        show-fullscreen-btn="{{false}}"
+        play-btn-position="bottom"
+        enable-progress-gesture="{{false}}"
+        enable-play-gesture="{{false}}"
+        enable-play-in-background="{{false}}"
+        object-fit="contain"
+        bindloadedmetadata="onVideoReady"
+        bindplay="onVideoPlay"
+        binderror="onVideoError"
+      />
+    </view>
+  </view>
+  <view class="startup-footer">
+    <view class="hello">准备好了，就一起去厨房看看</view>
+    <button
+      class="primary enter"
+      bindtap="enter"
+      disabled="{{entering}}"
+      loading="{{entering}}"
+    >
+      一起看看
+    </button>
+    <view class="small">厨房试摆 · 在家看见喜欢的样子</view>
+  </view>
+</view>

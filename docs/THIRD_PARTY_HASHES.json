@@ -1,0 +1,62 @@
+[
+  {
+    "path": "vendor/three.js",
+    "sha256": "0d53ba17e120e778678239ad998eabe8808b517a3b530fcfcac586ed2ad57ddf",
+    "bytes": 705383
+  },
+  {
+    "path": "vendor/regenerator-runtime.js",
+    "sha256": "f29183a812db318fd2e7fb4b8c99f9567d1475ec6322cf64c42eefc230710e36",
+    "bytes": 24412
+  },
+  {
+    "path": "vendor/platform.js",
+    "sha256": "8dc72f092648492a61cb466ff613b7c0eb2df3772fe0c57333bac30259e994d1",
+    "bytes": 359
+  },
+  {
+    "path": "vendor/FEATHER_LICENSE",
+    "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee",
+    "bytes": 1082
+  },
+  {
+    "path": "assets/icons/rotate-ccw-rose.svg",
+    "sha256": "38d63a5cb422364f667e9cae22f0c0864e1b1468cecc81359af81ba13a3659a4",
+    "bytes": 312
+  },
+  {
+    "path": "assets/icons/arrow-right-ink.svg",
+    "sha256": "e16a78ee044b1ed91613e76274b4188708fe36f722eb3af75e6574172110982a",
+    "bytes": 309
+  },
+  {
+    "path": "assets/icons/info-ink.svg",
+    "sha256": "c33cb90020d23eaa5057ca519e5d9aa30040feb1556cee6440851c45d60ba2fa",
+    "bytes": 342
+  },
+  {
+    "path": "assets/icons/x-ink.svg",
+    "sha256": "2751bc30eda4289a8c0bb22eb96bc5b03334461c7dff8a5deb7e39933d69aebe",
+    "bytes": 294
+  },
+  {
+    "path": "assets/icons/camera-rose.svg",
+    "sha256": "d686127a26c6f752407c8c9b496b11ff4e9b4fb1e62fe77f5de57353dc0da05e",
+    "bytes": 351
+  },
+  {
+    "path": "assets/icons/move-ink.svg",
+    "sha256": "95b33e8735ffece90a1ecbfa0ba068a14456fb1254d7959f3bd2051abf1b1801",
+    "bytes": 481
+  },
+  {
+    "path": "assets/icons/arrow-right-white.svg",
+    "sha256": "10eaa94bebc1255a379c5b9a922ba78b2c89b2fff1adc6112758229f1fbcd2c3",
+    "bytes": 309
+  },
+  {
+    "path": "assets/icons/download-white.svg",
+    "sha256": "6170cfce83211f25cf0e869af14c8684f54d79bbe129634f6216ef8797384d99",
+    "bytes": 365
+  }
+]

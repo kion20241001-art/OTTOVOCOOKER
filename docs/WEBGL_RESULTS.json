@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": 26,
+  "repeatedCanvasCycles": 14,
+  "rgba": [
+    22,
+    77,
+    133,
+    255
+  ],
+  "worldAnchor": [
+    0,
+    0.035,
+    -6.661338147750939e-16
+  ],
+  "pageErrors": [],
+  "outboundRequests": [],
+  "environment": "Chromium 153 / SwiftShader; synthetic frame and pose, not Douyin device"
+}

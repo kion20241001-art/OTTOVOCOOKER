@@ -1,0 +1,62 @@
+page {
+  background: #f6f1eb;
+  color: #342e2f;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft Yahei',
+    sans-serif;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+view,
+text,
+button {
+  box-sizing: border-box;
+}
+button {
+  font-size: 28rpx;
+  line-height: 1.2;
+  border: 0;
+  border-radius: 28rpx;
+  padding: 28rpx;
+  background: #ece5de;
+  color: #42383b;
+  margin: 0;
+}
+button::after {
+  border: 0;
+}
+button.primary {
+  background: #b97586;
+  color: #fff;
+}
+button[disabled] {
+  opacity: 0.42;
+}
+button.outline {
+  background: transparent;
+  border: 2rpx solid #d8b8c0;
+  color: #945c6b;
+}
+.brand {
+  font-size: 34rpx;
+  letter-spacing: 8rpx;
+  font-weight: 600;
+}
+.eyebrow {
+  font-size: 20rpx;
+  letter-spacing: 4rpx;
+  color: #9d777f;
+}
+.muted {
+  color: #8c8081;
+}
+.safe {
+  padding-bottom: calc(28rpx + env(safe-area-inset-bottom));
+}
+.pill {
+  padding: 12rpx 20rpx;
+  background: #f0e1e5;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  color: #93616e;
+}

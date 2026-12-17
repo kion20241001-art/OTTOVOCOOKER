@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "supported": "probably",
+  "playback": {
+    "time": 0.170336,
+    "width": 720,
+    "height": 1168,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6.041667
+  },
+  "pageErrors": [],
+  "responsiveLayouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "entryVisible": true
+    },
+    {
+      "width": 390,
+      "height": 740,
+      "entryVisible": true
+    },
+    {
+      "width": 430,
+      "height": 820,
+      "entryVisible": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "entryVisible": true
+    }
+  ],
+  "scope": "Browser video decoding/layout; native Douyin playback requires device verification"
+}

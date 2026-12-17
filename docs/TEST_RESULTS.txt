@@ -1,0 +1,17 @@
+Recorded: 2026-10-20
+Command: npm test
+Tests: 54
+Pass: 54
+Fail: 0
+Cancelled: 0
+Skipped: 0
+
+Command: npm run check
+JavaScript/CJS parsed: 23
+JSON parsed: 7
+TTML checked: 3
+Issues: []
+
+Startup media: H.264 720x1168, 6.041667 seconds, no audio; full FFmpeg decode PASS.
+Startup browser check: PASS. Actual H.264 playback advances, muted loop enabled, no controls, no page errors. Entry button stays in viewport at 320x568, 390x740, 430x820 and 844x390.
+Native Douyin IDE/device tests: NOT RUN.

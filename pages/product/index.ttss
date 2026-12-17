@@ -1,0 +1,100 @@
+@import '../ui.ttss';
+page {
+  background: #e9e1d8;
+}
+.landing {
+  height: 100vh;
+  min-height: 960rpx;
+  overflow: hidden;
+  position: relative;
+  background: #e9e1d8;
+}
+.landing-photo {
+  position: absolute;
+  top: -84rpx;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 84rpx);
+}
+.landing-shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(247, 242, 235, 0.12),
+    transparent 42%,
+    transparent 65%,
+    rgba(249, 246, 242, 0.18) 76%,
+    rgba(249, 247, 244, 0.94) 100%
+  );
+  pointer-events: none;
+}
+.landing-copy {
+  position: absolute;
+  left: 24rpx;
+  right: 24rpx;
+  top: 192rpx;
+  text-align: center;
+  color: #302c28;
+}
+.landing-brand {
+  font-size: 21rpx;
+  letter-spacing: 5rpx;
+  line-height: 1.5;
+}
+.landing-title {
+  font-size: 46rpx;
+  font-weight: 400;
+  margin-top: 20rpx;
+  line-height: 1.45;
+}
+.landing-subtitle {
+  color: #77716a;
+  font-size: 28rpx;
+  margin-top: 13rpx;
+  letter-spacing: 1rpx;
+}
+.landing-actions {
+  position: absolute;
+  bottom: calc(52rpx + env(safe-area-inset-bottom));
+  left: 86rpx;
+  right: 86rpx;
+  text-align: center;
+}
+.landing-start.ui-button {
+  height: 96rpx;
+  font-size: 38rpx;
+  font-weight: 400;
+  letter-spacing: 2rpx;
+}
+.landing-privacy {
+  font-size: 22rpx;
+  color: #77716a;
+  line-height: 1.6;
+  margin-top: 38rpx;
+  white-space: nowrap;
+}
+.landing-demo.ui-text-button {
+  margin: 13rpx auto 0;
+  font-size: 22rpx;
+  min-height: 64rpx;
+}
+.landing-demo .ui-icon {
+  width: 24rpx;
+  height: 24rpx;
+  margin-left: 4rpx;
+}
+@media (max-height: 650px) {
+  .landing-copy {
+    top: 106rpx;
+  }
+  .landing-actions {
+    bottom: calc(20rpx + env(safe-area-inset-bottom));
+  }
+  .landing-privacy {
+    margin-top: 22rpx;
+  }
+}

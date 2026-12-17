@@ -1,0 +1,117 @@
+/* Shared by product and try only; the startup page is unchanged. */
+.brand-signature {
+  position: absolute;
+  z-index: 3;
+  top: 3rpx;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 22rpx;
+  line-height: 34rpx;
+  letter-spacing: 1rpx;
+  color: #4d4740;
+  pointer-events: none;
+}
+.ui-icon {
+  width: 32rpx;
+  height: 32rpx;
+  display: inline-block;
+  flex-shrink: 0;
+}
+button.ui-button {
+  margin: 0;
+  width: 100%;
+  padding: 0 24rpx;
+  min-height: 80rpx;
+  border-radius: 999rpx;
+  font-size: 27rpx;
+  font-weight: 500;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+button.ui-button .ui-icon {
+  margin-right: 12rpx;
+}
+button.ui-primary {
+  background: #b88e85;
+  color: #fff;
+  border: 2rpx solid #b88e85;
+}
+button.ui-outline {
+  background: transparent;
+  border: 2rpx solid #b88e85;
+  color: #9b746b;
+}
+button.ui-button[disabled] {
+  opacity: 0.45;
+}
+button.ui-text-button {
+  border: 0;
+  background: transparent;
+  border-radius: 16rpx;
+  color: #85796f;
+  font-size: 23rpx;
+  min-height: 68rpx;
+  padding: 8rpx 12rpx;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button.ui-text-button .ui-icon {
+  margin-right: 10rpx;
+}
+.ui-sheet {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fdfbf9;
+  border-radius: 56rpx 56rpx 0 0;
+  color: #312c28;
+  padding: 34rpx 60rpx calc(34rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -4rpx 28rpx rgba(58, 42, 26, 0.03);
+}
+.sheet-handle {
+  margin: -14rpx auto 24rpx;
+  width: 44rpx;
+  height: 6rpx;
+  background: #e0dbd7;
+  border-radius: 8rpx;
+}
+.sheet-title {
+  font-size: 34rpx;
+  line-height: 1.45;
+  font-weight: 600;
+}
+.sheet-copy {
+  margin-top: 10rpx;
+  color: #8a8178;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+.sheet-note {
+  color: #978d84;
+  font-size: 21rpx;
+  line-height: 1.6;
+  text-align: center;
+}
+.slider-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 27rpx;
+  line-height: 1.5;
+  color: #4c443d;
+}
+.slider-value {
+  color: #8f6d63;
+  font-size: 27rpx;
+}
+slider.ui-slider {
+  margin: 24rpx 0 18rpx;
+}

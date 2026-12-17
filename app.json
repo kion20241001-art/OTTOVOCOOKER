@@ -1,0 +1,9 @@
+{
+  "pages": ["pages/start/index", "pages/product/index", "pages/try/index"],
+  "window": {
+    "navigationBarTitleText": "OTTOVO 厨房试摆",
+    "navigationBarBackgroundColor": "#f6f1eb",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f1eb"
+  }
+}

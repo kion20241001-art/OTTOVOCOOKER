@@ -1,0 +1,12 @@
+{
+  "name": "ottovo-douyin-kitchen",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Douyin mini program: live camera cookware placement with SLAM and manual height calibration",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "check": "node scripts/check-project.cjs",
+    "test:webgl": "node scripts/browser-smoke.cjs"
+  }
+}

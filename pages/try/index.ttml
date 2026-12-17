@@ -1,0 +1,82 @@
+<view class="try-page">
+  <view class="viewport" id="viewport">
+    <camera tt:if="{{cameraEnabled}}" class="camera-source" frame-size="medium" resolution="medium" device-position="back" flash="off" bindinitdone="onCameraReady" binderror="onCameraError" bindstop="onCameraStop" />
+    <canvas id="ar-canvas" type="webgl" disable-scroll="{{true}}" class="ar-canvas" bindtouchstart="touchStart" bindtouchend="touchEnd" />
+  </view>
+  <view class="brand-signature" tt:if="{{!error}}">传承爱的味道</view>
+  <view class="demo-label" tt:if="{{mode === 'demo' ? !error : false}}">演示场景 · 非实时厨房</view>
+  <view class="view-hint {{!tracking ? 'hint-search' : ''}}" tt:if="{{!error}}">{{status}}</view>
+  <view class="scan-guide" tt:if="{{!error ? !tracking : false}}">
+    <view class="scan-corner corner-tl"></view><view class="scan-corner corner-tr"></view>
+    <view class="scan-corner corner-bl"></view><view class="scan-corner corner-br"></view>
+    <view class="scan-line"></view>
+  </view>
+  <view class="search-status {{showWaitingHelp ? 'search-status-raised' : ''}}" tt:if="{{!error ? !tracking : false}}"><view class="search-dot"></view>慢慢移动手机，让厨房进入画面</view>
+  <view class="waiting-help" tt:if="{{!error ? (showWaitingHelp ? !tracking : false) : false}}">
+    <view class="waiting-buttons"><button class="ui-text-button" bindtap="retry">重新尝试</button><button class="ui-text-button" bindtap="demo">先看看演示</button></view>
+    <button class="ui-text-button diagnostic-link" bindtap="showDiagnostics">查看排查信息</button>
+  </view>
+  <view class="placement-cue" tt:if="{{stage === 'choose' ? (tracking ? !error : false) : false}}"><view class="placement-dot"></view></view>
+  <view class="ui-sheet calibration-sheet" tt:if="{{!error ? (showCalibrate ? tracking : false) : false}}">
+    <view class="sheet-handle"></view>
+    <view class="sheet-title">手机离台面有多高？</view>
+    <view class="sheet-copy">估计镜头到台面的垂直距离</view>
+    <view class="height-value">{{cameraHeight}}<text>cm</text></view>
+    <slider class="ui-slider" min="15" max="120" step="1" value="{{cameraHeight}}" activeColor="#b88e85" backgroundColor="#e8e2de" block-color="#b88e85" block-size="22" bindchanging="changeCameraHeight" bindchange="changeCameraHeight" />
+    <view class="slider-limits"><text>15 cm</text><text>120 cm</text></view>
+    <view class="calibration-note"><image class="ui-icon" src="/assets/icons/info-ink.svg" /><text>之后还可以微调锅架高度</text></view>
+    <button class="ui-button ui-primary" bindtap="confirmHeight" disabled="{{!tracking}}">确认高度，选择位置</button>
+  </view>
+  <view class="ui-sheet choose-sheet" tt:if="{{!error ? (stage === 'choose' ? tracking : false) : false}}">
+    <view class="choose-tip"><image class="ui-icon" src="/assets/icons/info-ink.svg" /><text>建议选择空置的灶眼</text></view>
+    <button class="ui-text-button" tt:if="{{mode === 'live'}}" bindtap="recalibrate">调整台面高度</button>
+    <view class="sheet-note">锅具为示意模型，实际外观以实物为准</view>
+  </view>
+  <view class="ui-sheet placed-sheet" tt:if="{{!error ? (stage === 'placed' ? (tracking ? !showAdjust : false) : false) : false}}">
+    <view class="placed-heading"><view class="product-name">{{product.name}}</view><text class="model-label">示意模型</text></view>
+    <view class="placed-body">
+      <view class="placed-options">
+        <view class="color-row">
+          <text class="color-caption">颜色</text>
+          <button tt:for="{{colors}}" tt:key="id" class="color-choice {{color.id === item.id ? 'is-selected' : ''}}" data-color="{{item.id}}" bindtap="chooseColor">
+            <view class="swatch-ring"><view class="color-dot" style="background:{{item.hex}}"></view></view><text>{{item.name}}</text>
+          </button>
+        </view>
+        <button class="ui-text-button adjust-link" bindtap="openAdjust"><image class="ui-icon" src="/assets/icons/move-ink.svg" />调整位置</button>
+      </view>
+      <view class="placed-divider"></view>
+      <view class="placed-actions">
+        <button class="ui-button ui-outline" bindtap="reset"><image class="ui-icon" src="/assets/icons/rotate-ccw-rose.svg" />重新摆放</button>
+        <button class="ui-button ui-primary" disabled="{{mode === 'demo' || !tracking || saving}}" loading="{{saving}}" bindtap="save"><image class="ui-icon" src="/assets/icons/download-white.svg" />{{saving ? '正在保存' : '保存画面'}}</button>
+      </view>
+    </view>
+    <view class="demo-save-note" tt:if="{{mode === 'demo'}}">想保存你家的搭配效果？返回商品页开启实时试摆</view>
+  </view>
+  <view class="ui-sheet adjust-sheet" tt:if="{{!error ? (showAdjust ? tracking : false) : false}}">
+    <view class="adjust-heading"><view class="sheet-title">调整到刚刚好</view><button class="ui-text-button close-adjust" bindtap="closeAdjust"><image class="ui-icon" src="/assets/icons/x-ink.svg" /><text class="close-label">完成</text></button></view>
+    <view class="slider-label"><text>锅架高度</text><text class="slider-value">{{rackHeight}} cm</text></view>
+    <slider class="ui-slider" min="0" max="10" step="0.5" value="{{rackHeight}}" activeColor="#b88e85" backgroundColor="#e8e2de" block-color="#b88e85" block-size="22" bindchanging="changeRackHeight" bindchange="changeRackHeight" />
+    <view class="adjust-rule"></view>
+    <view class="slider-label"><text>转一转锅具</text><text class="slider-value">{{yaw}}°</text></view>
+    <slider class="ui-slider" min="-180" max="180" step="1" value="{{yaw}}" activeColor="#b88e85" backgroundColor="#e8e2de" block-color="#b88e85" block-size="22" bindchanging="changeYaw" bindchange="changeYaw" />
+    <view class="sheet-note">轻点画面可重新选择位置</view>
+    <button class="ui-button ui-primary" bindtap="closeAdjust">调整好了</button>
+    <button class="ui-text-button height-link" tt:if="{{mode === 'live'}}" bindtap="recalibrate">重新估计台面高度</button>
+  </view>
+  <view class="color-toast {{showAdjust ? 'toast-adjust' : ''}}" tt:if="{{toast ? !error : false}}">{{toast}}</view>
+  <view class="error-page" tt:if="{{error}}">
+    <view class="brand-signature">传承爱的味道</view>
+    <view class="guide-photo"><image src="/assets/kitchen-guide.jpg" mode="aspectFill" /><text class="guide-label">厨房示意图</text></view>
+    <view class="error-content">
+      <image class="error-icon" src="/assets/icons/camera-rose.svg" />
+      <view class="error-title">{{errorKind === 'camera' ? '让它来你家做个客' : '让体验慢慢准备好'}}</view>
+      <view class="error-copy">{{errorKind === 'camera' ? '开启相机，看看锅具在你家厨房的样子' : error}}</view>
+      <view class="error-privacy">厨房画面仅在设备中处理</view>
+      <button class="ui-button ui-primary" tt:if="{{errorKind === 'camera'}}" bindtap="openSettings">去开启相机权限<image class="ui-icon" src="/assets/icons/arrow-right-white.svg" /></button>
+      <button class="ui-button ui-primary" tt:else bindtap="retry">重新尝试</button>
+      <button class="ui-button ui-outline" bindtap="demo">先看看演示</button>
+      <button class="ui-text-button" bindtap="backToProduct">返回商品页</button>
+      <button class="ui-text-button diagnostic-link" bindtap="showDiagnostics">查看排查信息</button>
+    </view>
+  </view>
+</view>
