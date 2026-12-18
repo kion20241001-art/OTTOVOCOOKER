@@ -1,0 +1,1 @@
+{ "navigationStyle": "custom", "navigationBarTextStyle": "white", "usingComponents": { "scene-player": "/components/scene-player/index" } }

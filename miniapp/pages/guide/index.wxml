@@ -1,0 +1,6 @@
+<view class="page">
+  <view class="h1">先逛逛，也可以直接试摆</view>
+  <view class="p">选择锅具，看看放在自己厨房里的样子。试摆不需要先激活角色。</view>
+  <view class="h2">一张 NFC 卡，一位厨房搭子</view>
+  <view class="p">登录后，将 NFC 卡靠近手机感应区，按页面提示确认激活。角色会随生活时段呈现不同日常。</view>
+</view>

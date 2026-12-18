@@ -1,0 +1,34 @@
+<view class="page">
+  <view class="stage">
+    <ar-scene wx:if="{{cameraOn}}" id="ar" sample="{{sample}}" zhazha-src="{{zhazhaSrc}}" bind:status="onStatus" />
+    <view wx:else class="intro">
+      <view class="h1">把锅具放进自己的厨房</view>
+      <view class="p">静态联调样例：锅体外径28cm、高15cm、底径19.5cm。把手和锅盖为近似造型，IP暂无动作。</view>
+      <button class="btn-primary btn-sm" hover-class="btn-hover" disabled="{{busy}}" bindtap="start">{{busy ? '正在检查…' : '开启相机并扫描'}}</button>
+    </view>
+  </view>
+  <view class="panel">
+    <view class="msg" aria-live="polite">{{message}}</view>
+    <block wx:if="{{cameraOn}}">
+      <view class="seg">
+        <view class="seg-item {{sample === 'pot' ? 'on' : ''}}" data-sample="pot" bindtap="onSample">28cm锅具</view>
+        <view class="seg-item {{sample === 'zhazha' ? 'on' : ''}} {{zhazhaReady ? '' : 'off'}}" data-sample="zhazha" bindtap="onSample">喳喳IP</view>
+      </view>
+      <view class="field">
+        <text>高度补偿 {{heightMm}}mm</text>
+        <slider min="0" max="{{maxHeight}}" step="1" value="{{heightMm}}" activeColor="#b6411c" block-size="20" bindchange="onHeight" />
+      </view>
+      <checkbox-group bindchange="onConfirm">
+        <label class="check"><checkbox value="ok" checked="{{confirmed}}" color="#b6411c" />我已核对接触位置与高度(手动参考，未验证贴合精度)</label>
+      </checkbox-group>
+      <view class="btns">
+        <button class="btn-primary btn-sm" hover-class="btn-hover" disabled="{{!ready || !tracking || !confirmed}}" bindtap="place">放置</button>
+        <button class="btn-ghost" hover-class="btn-hover" bindtap="rescan">重新扫描</button>
+      </view>
+      <view wx:if="{{placed}}" class="field">
+        <text>旋转 {{yaw}}°(比例固定为 1)</text>
+        <slider min="0" max="360" step="1" value="{{yaw}}" activeColor="#b6411c" block-size="20" bindchanging="onYaw" bindchange="onYaw" />
+      </view>
+    </block>
+  </view>
+</view>

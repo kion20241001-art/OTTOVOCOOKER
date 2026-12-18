@@ -1,0 +1,5 @@
+{
+  "navigationBarTitleText": "厨房 AR 试摆",
+  "disableScroll": true,
+  "usingComponents": { "ar-scene": "../../components/ar-scene/index" }
+}

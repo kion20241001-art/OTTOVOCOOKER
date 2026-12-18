@@ -1,0 +1,12 @@
+<view class="wrap">
+  <view wx:if="{{showAr}}" class="ar-entry" bindtap="openAr" aria-role="button">试摆28cm联调样例</view>
+  <view wx:if="{{state === 'loading'}}" class="center"><text class="muted">正在加载…</text></view>
+  <view wx:elif="{{state === 'error'}}" class="center" bindtap="load"><text class="link">{{message}}</text></view>
+  <view wx:elif="{{state === 'empty'}}" class="center"><text class="muted">锅具正在准备中，稍后再来看看。</text></view>
+  <view wx:else class="list">
+    <view wx:for="{{items}}" wx:key="id" class="row">
+      <view class="info"><text class="name">{{item.name}}</text><text class="color">{{item.color}}</text></view>
+      <view class="try" bindtap="onTry" aria-role="button">试摆</view>
+    </view>
+  </view>
+</view>

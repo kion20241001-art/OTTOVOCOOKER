@@ -1,0 +1,38 @@
+{
+  "pages": [
+    "pages/kitchen/index",
+    "pages/pantry/index",
+    "pages/shop/index",
+    "pages/me/index",
+    "pages/scene/index",
+    "pages/guide/index",
+    "pages/login/index",
+    "pages/catalog/index"
+  ],
+  "subpackages": [
+    { "root": "packageAR", "name": "ar", "pages": ["pages/ar/index"] }
+  ],
+  "window": {
+    "navigationBarTitleText": "OTTOVO 小厨房",
+    "navigationBarBackgroundColor": "#f2f7f2",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f2f7f2",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#203d36",
+    "selectedColor": "#b6411c",
+    "backgroundColor": "#ffffff",
+    "list": [
+      { "pagePath": "pages/kitchen/index", "text": "我的厨房" },
+      { "pagePath": "pages/pantry/index", "text": "食材柜" },
+      { "pagePath": "pages/shop/index", "text": "小卖部" },
+      { "pagePath": "pages/me/index", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json",
+  "__usePrivacyCheck__": true
+}

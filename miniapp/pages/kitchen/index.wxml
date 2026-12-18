@@ -1,0 +1,17 @@
+<view class="home">
+  <view class="head">
+    <view class="top"><text class="logo">OTTOVO</text><text class="badge">公共演示</text></view>
+    <view class="h1">今天，也好好吃饭</view>
+    <view class="sub">在 OTTOVO 的小厨房，轻松摆好锅具，\n让下厨与生活更有温度。</view>
+  </view>
+  <view class="stage">
+    <scene-player clip="{{clip}}" active="{{active}}" blend-edges openable bind:open="openScene" />
+  </view>
+  <view class="actions">
+    <button class="btn-primary" hover-class="btn-hover" bindtap="tryOn">开始试摆</button>
+    <view class="support-row">
+      <view class="support" hover-class="btn-hover" bindtap="learn" aria-role="button"><text>认识小厨房</text><text class="chev">›</text></view>
+      <view class="support" hover-class="btn-hover" bindtap="shop" aria-role="button"><text>去小卖部</text><text class="chev">›</text></view>
+    </view>
+  </view>
+</view>

@@ -1,2 +1,0 @@
-pot PASS: digest, static geometry, metres, floor origin, USDZ dependencies and dimensions
-zhazha PASS: digest, static geometry, metres, floor origin, USDZ dependencies and dimensions

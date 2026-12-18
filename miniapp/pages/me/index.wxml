@@ -1,0 +1,5 @@
+<view class="guest">
+  <image class="icon" src="/assets/icons/me.png" />
+  <view class="msg">把厨房里的小日常，慢慢留在这里。</view>
+  <button class="btn-primary btn-sm login" hover-class="btn-hover" bindtap="login">去登录</button>
+</view>
