@@ -1,5 +1,0 @@
-<view class="page">
-  <view class="reason">{{reason}}</view>
-  <view class="note">正式登录与 NFC 激活服务尚未接通。你可以先返回浏览商品和试摆入口。</view>
-  <button class="btn-primary btn-sm" hover-class="btn-hover" bindtap="back">返回刚才的页面</button>
-</view>

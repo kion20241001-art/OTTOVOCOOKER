@@ -1,5 +1,0 @@
-<view class="guest">
-  <image class="icon" src="/assets/icons/pantry.png" />
-  <view class="msg">登录后，记下食材，也记下一餐的日常。</view>
-  <button class="btn-primary btn-sm login" hover-class="btn-hover" bindtap="login">去登录</button>
-</view>

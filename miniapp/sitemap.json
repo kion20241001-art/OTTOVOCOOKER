@@ -1,1 +1,0 @@
-{ "desc": "不允许微信搜索收录页面内容", "rules": [{ "action": "disallow", "page": "*" }] }

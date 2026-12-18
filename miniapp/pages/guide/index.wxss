@@ -1,4 +1,0 @@
-.page { padding: 48rpx; }
-.h1 { font-size: 48rpx; font-weight: 700; }
-.h2 { margin-top: 56rpx; font-size: 40rpx; font-weight: 700; }
-.p { margin-top: 24rpx; line-height: 1.8; }

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "pot_reference": {
+    "outer_diameter_mm": 280,
+    "body_height_mm": 150,
+    "base_diameter_mm": 195,
+    "actual_nominal_size_is_inner_diameter": true,
+    "accepted_for_approximate_testing_only": true
+  },
+  "items": [
+    {
+      "id": "pot",
+      "label": "28cm锅具联调样例",
+      "glb": "pot.glb",
+      "sha256": "3cbbfde396db091555497437c42d4bb4f49630f4af345e41316f479f6da3684d",
+      "bytes": 575628,
+      "sample_only": true,
+      "animated": false,
+      "dimensions_m": [
+        0.368,
+        0.2135,
+        0.28
+      ],
+      "ios": {
+        "file": "pot.usdz",
+        "dimensions_m": [
+          0.36800000071525574,
+          0.2134999930858612,
+          0.2800000011920929
+        ],
+        "sha256": "51491deb055f97f2670bb134887b60336306260006e1f6df5ca742cb102d418c",
+        "bytes": 599880
+      }
+    },
+    {
+      "id": "zhazha",
+      "label": "喳喳静态联调样例",
+      "glb": "zhazha.glb",
+      "sha256": "4e7149d14bb7ec8fde29c85145acc7f2ee23081214a7658546cd49bd6bfb9441",
+      "bytes": 2214920,
+      "sample_only": true,
+      "animated": false,
+      "dimensions_m": [
+        0.14499,
+        0.18,
+        0.14739
+      ],
+      "ios": {
+        "file": "zhazha.usdz",
+        "dimensions_m": [
+          0.14498881995677948,
+          0.18000000715255737,
+          0.14738985151052475
+        ],
+        "sha256": "54f75922caed6bac651c081f68537ab3b24b0a9f126792d3eec09abb3fd5b0ab",
+        "bytes": 1392994
+      }
+    }
+  ]
+}

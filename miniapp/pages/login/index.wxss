@@ -1,3 +1,0 @@
-.page { padding: 48rpx; }
-.reason { font-size: 44rpx; font-weight: 700; line-height: 1.4; }
-.note { margin: 40rpx 0 56rpx; line-height: 1.8; }

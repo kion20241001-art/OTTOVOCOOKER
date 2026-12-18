@@ -1,0 +1,441 @@
+﻿2026-11-11T08:15:19.9373970Z Current runner version: '2.338.2'
+2026-11-11T08:15:19.9386280Z ##[group]Runner Image Provisioner
+2026-11-11T08:15:19.9386880Z Hosted Compute Agent
+2026-11-11T08:15:19.9387310Z Version: 20261028.624
+2026-11-11T08:15:19.9387700Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-11T08:15:19.9388130Z Build Date: 2026-10-28T21:51:42Z
+2026-11-11T08:15:19.9388580Z Worker ID: {b4c7e28c-2315-41b4-bdcc-385269381a3d}
+2026-11-11T08:15:19.9389020Z Region: westus
+2026-11-11T08:15:19.9389340Z Cloud: MacCloud
+2026-11-11T08:15:19.9389660Z ##[endgroup]
+2026-11-11T08:15:19.9390390Z ##[group]Operating System
+2026-11-11T08:15:19.9390750Z macOS
+2026-11-11T08:15:19.9391050Z 26.7.2
+2026-11-11T08:15:19.9391470Z 25G332
+2026-11-11T08:15:19.9391890Z ##[endgroup]
+2026-11-11T08:15:19.9392270Z ##[group]Runner Image
+2026-11-11T08:15:19.9392620Z Image: macos-26-arm64
+2026-11-11T08:15:19.9393000Z Version: 20261102.0473.1
+2026-11-11T08:15:19.9393800Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261102.0473/images/macos/macos-26-arm64-Readme.md
+2026-11-11T08:15:19.9394790Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261102.0473
+2026-11-11T08:15:19.9395490Z ##[endgroup]
+2026-11-11T08:15:19.9438000Z ##[group]GITHUB_TOKEN Permissions
+2026-11-11T08:15:19.9439900Z Contents: read
+2026-11-11T08:15:19.9440250Z Metadata: read
+2026-11-11T08:15:19.9440560Z ##[endgroup]
+2026-11-11T08:15:19.9441820Z Secret source: Actions
+2026-11-11T08:15:19.9442340Z Cache mode: write
+2026-11-11T08:15:19.9442730Z Prepare workflow directory
+2026-11-11T08:15:19.9685590Z Prepare all required actions
+2026-11-11T08:15:19.9717190Z Getting action download info
+2026-11-11T08:15:20.1284450Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-11T08:15:20.2676530Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-11T08:15:20.4210540Z Complete job name: ios-ar-compile
+2026-11-11T08:15:20.4680600Z ##[group]Run actions/checkout@v4
+2026-11-11T08:15:20.4681130Z with:
+2026-11-11T08:15:20.4681520Z   repository: kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:15:20.4684260Z   token: ***
+2026-11-11T08:15:20.4684580Z   ssh-strict: true
+2026-11-11T08:15:20.4684950Z   ssh-user: git
+2026-11-11T08:15:20.4685310Z   persist-credentials: true
+2026-11-11T08:15:20.4685650Z   clean: true
+2026-11-11T08:15:20.4686060Z   sparse-checkout-cone-mode: true
+2026-11-11T08:15:20.4686430Z   fetch-depth: 1
+2026-11-11T08:15:20.4686800Z   fetch-tags: false
+2026-11-11T08:15:20.4687210Z   show-progress: true
+2026-11-11T08:15:20.4687600Z   lfs: false
+2026-11-11T08:15:20.4688060Z   submodules: false
+2026-11-11T08:15:20.4688470Z   set-safe-directory: true
+2026-11-11T08:15:20.4688920Z   allow-unsafe-pr-checkout: false
+2026-11-11T08:15:20.4689550Z env:
+2026-11-11T08:15:20.4689880Z   CI: true
+2026-11-11T08:15:20.4690220Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:20.4690700Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:20.4691210Z ##[endgroup]
+2026-11-11T08:15:20.5966520Z Syncing repository: kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:15:20.5968070Z ##[group]Getting Git version info
+2026-11-11T08:15:20.5968610Z Working directory is '/Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER'
+2026-11-11T08:15:20.5969380Z [command]/opt/homebrew/bin/git version
+2026-11-11T08:15:20.6460860Z git version 2.56.0
+2026-11-11T08:15:20.6485270Z ##[endgroup]
+2026-11-11T08:15:20.6490370Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/b12a8232-201a-4c05-8fd6-87012f5e5da7/.gitconfig'
+2026-11-11T08:15:20.6491630Z Temporarily overriding HOME='/Users/runner/work/_temp/b12a8232-201a-4c05-8fd6-87012f5e5da7' before making global git config changes
+2026-11-11T08:15:20.6492760Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T08:15:20.6493640Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:15:20.6580310Z Deleting the contents of '/Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER'
+2026-11-11T08:15:20.6584100Z ##[group]Initializing the repository
+2026-11-11T08:15:20.6587650Z [command]/opt/homebrew/bin/git init /Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:15:20.6753250Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-11T08:15:20.6756550Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-11T08:15:20.6757470Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-11T08:15:20.6758130Z hint: call:
+2026-11-11T08:15:20.6758430Z hint:
+2026-11-11T08:15:20.6758870Z hint: 	git config --global init.defaultBranch <name>
+2026-11-11T08:15:20.6759380Z hint:
+2026-11-11T08:15:20.6759850Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-11T08:15:20.6760670Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-11T08:15:20.6761240Z hint:
+2026-11-11T08:15:20.6761640Z hint: 	git branch -m <name>
+2026-11-11T08:15:20.6762110Z hint:
+2026-11-11T08:15:20.6762610Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-11T08:15:20.6763430Z Initialized empty Git repository in /Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER/.git/
+2026-11-11T08:15:20.6767570Z [command]/opt/homebrew/bin/git remote add origin https://github.com/kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:15:20.6831910Z ##[endgroup]
+2026-11-11T08:15:20.6832590Z ##[group]Disabling automatic garbage collection
+2026-11-11T08:15:20.6834780Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2026-11-11T08:15:20.6888650Z ##[endgroup]
+2026-11-11T08:15:20.6889220Z ##[group]Setting up auth
+2026-11-11T08:15:20.6893090Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T08:15:20.6946070Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T08:15:20.7694600Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T08:15:20.7761550Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T08:15:20.8446200Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T08:15:20.8497440Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T08:15:20.9150990Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-11T08:15:20.9210790Z ##[endgroup]
+2026-11-11T08:15:20.9211440Z ##[group]Fetching the repository
+2026-11-11T08:15:20.9216480Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ece0e521e62addcde938449a4cb30625007eacbc:refs/remotes/origin/main
+2026-11-11T08:15:29.4697600Z From https://github.com/kion20241001-art/OTTOVOCOOKER
+2026-11-11T08:15:29.4700070Z  * [new ref]         ece0e521e62addcde938449a4cb30625007eacbc -> origin/main
+2026-11-11T08:15:29.4702500Z ##[endgroup]
+2026-11-11T08:15:29.4703450Z ##[group]Determining the checkout info
+2026-11-11T08:15:29.4704450Z ##[endgroup]
+2026-11-11T08:15:29.4705830Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2026-11-11T08:15:29.4792330Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-11T08:15:29.4862800Z ##[group]Checking out the ref
+2026-11-11T08:15:29.4866680Z [command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-11T08:15:29.6482630Z Switched to a new branch 'main'
+2026-11-11T08:15:29.6485470Z branch 'main' set up to track 'origin/main'.
+2026-11-11T08:15:29.6494400Z ##[endgroup]
+2026-11-11T08:15:29.6590530Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2026-11-11T08:15:29.6662680Z ece0e521e62addcde938449a4cb30625007eacbc
+2026-11-11T08:15:29.6840380Z ##[group]Run git clone --depth 1 --branch 3.47.9 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+2026-11-11T08:15:29.6843000Z [36;1mgit clone --depth 1 --branch 3.47.9 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"[0m
+2026-11-11T08:15:29.6881260Z shell: /bin/bash -e {0}
+2026-11-11T08:15:29.6882030Z env:
+2026-11-11T08:15:29.6882560Z   CI: true
+2026-11-11T08:15:29.6883190Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:29.6892210Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:29.6892980Z ##[endgroup]
+2026-11-11T08:15:29.7296730Z Cloning into '/Users/runner/work/_temp/flutter'...
+2026-11-11T08:15:32.5558550Z Updating files:  70% (11327/16076)
+2026-11-11T08:15:32.5712200Z Updating files:  71% (11414/16076)
+2026-11-11T08:15:32.5869590Z Updating files:  72% (11575/16076)
+2026-11-11T08:15:32.6028220Z Updating files:  73% (11736/16076)
+2026-11-11T08:15:32.6174380Z Updating files:  74% (11897/16076)
+2026-11-11T08:15:32.6378340Z Updating files:  75% (12057/16076)
+2026-11-11T08:15:32.6603400Z Updating files:  76% (12218/16076)
+2026-11-11T08:15:32.6810530Z Updating files:  77% (12379/16076)
+2026-11-11T08:15:32.7001990Z Updating files:  78% (12540/16076)
+2026-11-11T08:15:32.7206120Z Updating files:  79% (12701/16076)
+2026-11-11T08:15:32.7386090Z Updating files:  80% (12861/16076)
+2026-11-11T08:15:32.7613890Z Updating files:  81% (13022/16076)
+2026-11-11T08:15:32.7757710Z Updating files:  82% (13183/16076)
+2026-11-11T08:15:32.7926680Z Updating files:  83% (13344/16076)
+2026-11-11T08:15:32.8108960Z Updating files:  84% (13504/16076)
+2026-11-11T08:15:32.8268030Z Updating files:  85% (13665/16076)
+2026-11-11T08:15:32.8468890Z Updating files:  86% (13826/16076)
+2026-11-11T08:15:32.8607200Z Updating files:  87% (13987/16076)
+2026-11-11T08:15:32.8715640Z Updating files:  88% (14147/16076)
+2026-11-11T08:15:32.8899130Z Updating files:  89% (14308/16076)
+2026-11-11T08:15:32.9050650Z Updating files:  90% (14469/16076)
+2026-11-11T08:15:32.9214010Z Updating files:  91% (14630/16076)
+2026-11-11T08:15:32.9520370Z Updating files:  92% (14790/16076)
+2026-11-11T08:15:32.9667450Z Updating files:  93% (14951/16076)
+2026-11-11T08:15:32.9834200Z Updating files:  94% (15112/16076)
+2026-11-11T08:15:33.0022490Z Updating files:  95% (15273/16076)
+2026-11-11T08:15:33.0219160Z Updating files:  96% (15433/16076)
+2026-11-11T08:15:33.0398960Z Updating files:  97% (15594/16076)
+2026-11-11T08:15:33.0554530Z Updating files:  98% (15755/16076)
+2026-11-11T08:15:33.0721110Z Updating files:  99% (15916/16076)
+2026-11-11T08:15:33.0721770Z Updating files: 100% (16076/16076)
+2026-11-11T08:15:33.0722370Z Updating files: 100% (16076/16076), done.
+2026-11-11T08:15:33.0963030Z ##[group]Run echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+2026-11-11T08:15:33.0963400Z [36;1mecho "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"[0m
+2026-11-11T08:15:33.0998340Z shell: /bin/bash -e {0}
+2026-11-11T08:15:33.0998570Z env:
+2026-11-11T08:15:33.0998730Z   CI: true
+2026-11-11T08:15:33.0998900Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:33.0999110Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:33.0999310Z ##[endgroup]
+2026-11-11T08:15:33.1348960Z ##[group]Run flutter pub get --enforce-lockfile
+2026-11-11T08:15:33.1349380Z [36;1mflutter pub get --enforce-lockfile[0m
+2026-11-11T08:15:33.1379450Z shell: /bin/bash -e {0}
+2026-11-11T08:15:33.1379660Z env:
+2026-11-11T08:15:33.1379830Z   CI: true
+2026-11-11T08:15:33.1380010Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:33.1380270Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:15:33.1380500Z ##[endgroup]
+2026-11-11T08:15:33.2556130Z Downloading Darwin arm64 Dart SDK from Flutter engine 89c39edfdfae2949f6806e4a315c0c08522238b7...
+2026-11-11T08:15:33.2850930Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+2026-11-11T08:15:33.2851530Z                                  Dload  Upload   Total   Spent    Left  Speed
+2026-11-11T08:15:33.2852730Z 
+2026-11-11T08:15:33.5551720Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-11-11T08:15:34.5557100Z   8  215M    8 18.1M    0     0  67.2M      0  0:00:03 --:--:--  0:00:03 67.0M
+2026-11-11T08:15:35.5569830Z  50  215M   50  109M    0     0  86.3M      0  0:00:02  0:00:01  0:00:01 86.3M
+2026-11-11T08:15:35.7248260Z  93  215M   93  201M    0     0  88.5M      0  0:00:02  0:00:02 --:--:-- 88.5M
+2026-11-11T08:15:35.7249630Z 100  215M  100  215M    0     0  88.5M      0  0:00:02  0:00:02 --:--:-- 88.5M
+2026-11-11T08:15:40.6964180Z Building flutter tool...
+2026-11-11T08:15:40.7484710Z Resolving dependencies...
+2026-11-11T08:15:41.0557020Z Downloading packages...
+2026-11-11T08:15:43.9208870Z + _fe_analyzer_shared 95.0.0 (111.0.0 available)
+2026-11-11T08:15:43.9209270Z + analyzer 10.1.0 (14.7.0 available)
+2026-11-11T08:15:43.9209520Z + archive 3.6.1 (4.6.0 available)
+2026-11-11T08:15:43.9209760Z + args 2.7.0
+2026-11-11T08:15:43.9209940Z + async 2.13.1
+2026-11-11T08:15:43.9210140Z + boolean_selector 2.1.2
+2026-11-11T08:15:43.9210370Z + browser_launcher 1.1.3 (1.2.0 available)
+2026-11-11T08:15:43.9210640Z + built_collection 5.1.1 (6.0.0 available)
+2026-11-11T08:15:43.9210910Z + built_value 8.12.6 (8.13.0 available)
+2026-11-11T08:15:43.9211160Z + checked_yaml 2.0.4
+2026-11-11T08:15:43.9211350Z + cli_config 0.2.0
+2026-11-11T08:15:43.9211560Z + clock 1.1.2 (1.1.3 available)
+2026-11-11T08:15:43.9211800Z + code_assets 1.2.1 (2.2.0 available)
+2026-11-11T08:15:43.9212040Z + code_builder 4.11.1 (4.13.0 available)
+2026-11-11T08:15:43.9212250Z + collection 1.19.1
+2026-11-11T08:15:43.9212430Z + completion 1.0.2
+2026-11-11T08:15:43.9212610Z + convert 3.1.2
+2026-11-11T08:15:43.9212780Z + coverage 1.15.1 (1.16.0 available)
+2026-11-11T08:15:43.9213030Z + crypto 3.0.7 (3.0.8 available)
+2026-11-11T08:15:43.9213250Z + csslib 1.0.2
+2026-11-11T08:15:43.9213390Z + dap 1.4.0
+2026-11-11T08:15:43.9213530Z + dart_service_protocol_shared 0.0.3
+2026-11-11T08:15:43.9213750Z + dart_style 3.1.7 (3.1.14 available)
+2026-11-11T08:15:43.9214000Z + data_assets 0.20.0
+2026-11-11T08:15:43.9214190Z + dds 5.4.0
+2026-11-11T08:15:43.9214390Z + dds_service_extensions 2.1.0
+2026-11-11T08:15:43.9214620Z + devtools_shared 13.1.0 (14.0.0 available)
+2026-11-11T08:15:43.9214870Z + dtd 4.0.0
+2026-11-11T08:15:43.9215040Z + dwds 27.1.2 (27.2.1 available)
+2026-11-11T08:15:43.9215280Z + extension_discovery 2.1.0 (2.1.1 available)
+2026-11-11T08:15:43.9215520Z + fake_async 1.3.3
+2026-11-11T08:15:43.9215680Z + ffi 2.2.0
+2026-11-11T08:15:43.9215820Z + file 7.0.1
+2026-11-11T08:15:43.9215960Z + file_testing 3.0.2 (3.1.0 available)
+2026-11-11T08:15:43.9216170Z + fixnum 1.1.1
+2026-11-11T08:15:43.9216400Z + flutter_template_images 5.0.0 (5.0.1 available)
+2026-11-11T08:15:43.9216690Z + frontend_server_client 4.0.0 (4.2.0 available)
+2026-11-11T08:15:43.9216960Z + glob 2.1.3 (2.2.0 available)
+2026-11-11T08:15:43.9217130Z + graphs 2.3.2
+2026-11-11T08:15:43.9217280Z + hooks 2.0.2 (2.2.0 available)
+2026-11-11T08:15:43.9217500Z + hooks_runner 1.5.0 (2.0.0 available)
+2026-11-11T08:15:43.9217730Z + html 0.15.6 (0.15.7 available)
+2026-11-11T08:15:43.9217940Z + http 1.6.0
+2026-11-11T08:15:43.9218120Z + http_multi_server 3.2.2 (3.2.3 available)
+2026-11-11T08:15:43.9218880Z + http_parser 4.1.2
+2026-11-11T08:15:43.9219120Z + intl 0.20.3
+2026-11-11T08:15:43.9219330Z + io 1.0.5 (1.1.0 available)
+2026-11-11T08:15:43.9219550Z + js 0.7.2 (discontinued)
+2026-11-11T08:15:43.9219770Z + json_annotation 4.12.0
+2026-11-11T08:15:43.9219970Z + json_rpc_2 4.1.0
+2026-11-11T08:15:43.9220140Z + logging 1.3.0
+2026-11-11T08:15:43.9220310Z + matcher 0.12.20
+2026-11-11T08:15:43.9220510Z + meta 1.18.3 (1.19.0 available)
+2026-11-11T08:15:43.9220720Z + mime 2.0.0 (2.1.0 available)
+2026-11-11T08:15:43.9220940Z + multicast_dns 0.3.3+1
+2026-11-11T08:15:43.9233120Z + mustache_template 2.0.5 (2.0.6 available)
+2026-11-11T08:15:43.9233410Z + native_stack_traces 0.6.1 (0.7.1 available)
+2026-11-11T08:15:43.9233650Z + node_preamble 2.0.2
+2026-11-11T08:15:43.9234140Z + package_config 2.2.0 (3.0.0 available)
+2026-11-11T08:15:43.9234320Z + path 1.9.1
+2026-11-11T08:15:43.9234490Z + petitparser 7.0.2 (7.1.0 available)
+2026-11-11T08:15:43.9234720Z + platform 3.1.6 (3.2.0 available)
+2026-11-11T08:15:43.9234890Z + pool 1.5.2 (1.5.3 available)
+2026-11-11T08:15:43.9235050Z + process 5.0.5 (5.0.6 available)
+2026-11-11T08:15:43.9235260Z + pub_semver 2.2.0 (2.2.1 available)
+2026-11-11T08:15:43.9235510Z + pubspec_parse 1.5.0 (1.7.0 available)
+2026-11-11T08:15:43.9235780Z + record_use 0.6.0 (1.1.1 available)
+2026-11-11T08:15:43.9236000Z + shelf 1.4.2 (1.4.3 available)
+2026-11-11T08:15:43.9236200Z + shelf_packages_handler 3.0.2
+2026-11-11T08:15:43.9236350Z + shelf_proxy 1.0.5
+2026-11-11T08:15:43.9236490Z + shelf_static 1.1.3 (1.2.0 available)
+2026-11-11T08:15:43.9236690Z + shelf_web_socket 3.0.0
+2026-11-11T08:15:43.9236890Z + source_map_stack_trace 2.1.2
+2026-11-11T08:15:43.9237100Z + source_maps 0.10.13 (0.10.14 available)
+2026-11-11T08:15:43.9237340Z + source_span 1.10.2
+2026-11-11T08:15:43.9237510Z + sprintf 7.0.0
+2026-11-11T08:15:43.9237680Z + sse 4.2.0
+2026-11-11T08:15:43.9237850Z + stack_trace 1.12.1 (1.12.2 available)
+2026-11-11T08:15:43.9238090Z + standard_message_codec 0.0.1+5
+2026-11-11T08:15:43.9238310Z + stream_channel 2.1.4
+2026-11-11T08:15:43.9238510Z + string_scanner 1.4.1
+2026-11-11T08:15:43.9238680Z + sync_http 0.3.1
+2026-11-11T08:15:43.9238840Z + term_glyph 1.2.2
+2026-11-11T08:15:43.9239020Z + test 1.31.1 (1.33.0 available)
+2026-11-11T08:15:43.9239220Z + test_api 0.7.12 (0.7.15 available)
+2026-11-11T08:15:43.9239430Z + test_core 0.6.18 (0.6.21 available)
+2026-11-11T08:15:43.9239630Z + typed_data 1.4.0
+2026-11-11T08:15:43.9239780Z + unified_analytics 8.0.15 (8.4.0 available)
+2026-11-11T08:15:43.9239960Z + uuid 4.5.3 (4.6.0 available)
+2026-11-11T08:15:43.9240120Z + vm_service 15.2.0 (15.4.0 available)
+2026-11-11T08:15:43.9240350Z + vm_service_interface 2.0.1
+2026-11-11T08:15:43.9240550Z + vm_snapshot_analysis 0.7.6
+2026-11-11T08:15:43.9240750Z + watcher 1.2.1
+2026-11-11T08:15:43.9240920Z + web 1.1.1 (1.1.2 available)
+2026-11-11T08:15:43.9241110Z + web_socket 1.0.1
+2026-11-11T08:15:43.9241280Z + web_socket_channel 3.0.3
+2026-11-11T08:15:43.9241480Z + webdriver 3.1.0 (3.2.0 available)
+2026-11-11T08:15:43.9241690Z + webkit_inspection_protocol 1.2.1
+2026-11-11T08:15:43.9241900Z + xml 6.6.1 (7.1.0 available)
+2026-11-11T08:15:43.9242100Z + yaml 3.1.3 (3.1.4 available)
+2026-11-11T08:15:43.9242270Z + yaml_edit 2.2.4
+2026-11-11T08:15:43.9242420Z Changed 101 dependencies!
+2026-11-11T08:15:43.9242630Z 1 package is discontinued.
+2026-11-11T08:15:43.9242940Z 50 packages have newer versions incompatible with dependency constraints.
+2026-11-11T08:15:43.9243310Z Try `dart pub outdated` for more information.
+2026-11-11T08:15:56.3209910Z [1/10] Material Fonts                                              155ms
+2026-11-11T08:15:56.7574920Z [2/10] Gradle Wrapper                                                7ms
+2026-11-11T08:15:56.7678400Z [3/10] Flutter SDK
+2026-11-11T08:15:56.8339520Z   ├─ [1/5] sky_engine                                               60ms
+2026-11-11T08:15:57.1243870Z   ├─ [2/5] flutter_gpu                                               8ms
+2026-11-11T08:15:57.3367090Z   ├─ [3/5] flutter_patched_sdk                                     148ms
+2026-11-11T08:15:57.6766130Z   ├─ [4/5] flutter_patched_sdk_product                             124ms
+2026-11-11T08:15:58.7730550Z   └─ [5/5] darwin-arm64                                            882ms
+2026-11-11T08:16:00.7276860Z [4/10] iOS USB Artifact: libimobiledevice                           21ms
+2026-11-11T08:16:00.8238340Z [5/10] iOS USB Artifact: libusbmuxd                                  7ms
+2026-11-11T08:16:00.8863190Z [6/10] iOS USB Artifact: libplist                                   10ms
+2026-11-11T08:16:01.0668290Z [7/10] iOS USB Artifact: openssl                                   133ms
+2026-11-11T08:16:01.3107510Z [8/10] iOS USB Artifact: libimobiledeviceglue                        8ms
+2026-11-11T08:16:01.3647600Z [9/10] iOS USB Artifact: ios-deploy                                  9ms
+2026-11-11T08:16:01.5089050Z [10/10] darwin-arm64/font-subset                                    81ms
+2026-11-11T08:16:01.7246310Z Resolving dependencies...
+2026-11-11T08:16:01.9577520Z Downloading packages...
+2026-11-11T08:16:04.0067280Z   code_assets 1.2.1 (2.2.0 available)
+2026-11-11T08:16:04.0078980Z   cupertino_icons 1.0.8 (2.0.0 available)
+2026-11-11T08:16:04.0093840Z   flutter_secure_storage 9.2.4 (11.2.0 available)
+2026-11-11T08:16:04.0109970Z   flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+2026-11-11T08:16:04.0122520Z   flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+2026-11-11T08:16:04.0131720Z   flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+2026-11-11T08:16:04.0152090Z   flutter_secure_storage_web 1.2.1 (2.1.1 available)
+2026-11-11T08:16:04.0168840Z   flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+2026-11-11T08:16:04.0188580Z   flutter_svg 2.3.2 (2.3.3 available)
+2026-11-11T08:16:04.0225290Z   hooks 2.0.2 (2.2.0 available)
+2026-11-11T08:16:04.0253060Z   js 0.6.7 (0.7.2 available)
+2026-11-11T08:16:04.0287150Z   material_color_utilities 0.13.0 (0.13.1 available)
+2026-11-11T08:16:04.0320050Z   meta 1.18.3 (1.19.0 available)
+2026-11-11T08:16:04.0333490Z   objective_c 9.5.0 (9.6.3 available)
+2026-11-11T08:16:04.0358530Z   petitparser 7.0.2 (7.1.0 available)
+2026-11-11T08:16:04.0375430Z   record_use 0.6.0 (1.1.1 available)
+2026-11-11T08:16:04.0388580Z   test_api 0.7.12 (0.7.15 available)
+2026-11-11T08:16:04.0399220Z   vector_graphics 1.2.6 (1.2.7 available)
+2026-11-11T08:16:04.0411380Z   vector_graphics_codec 1.1.13 (1.2.0 available)
+2026-11-11T08:16:04.0424910Z   vector_graphics_compiler 1.3.4 (1.3.5 available)
+2026-11-11T08:16:04.0458580Z   vector_math 2.4.0 (2.4.4 available)
+2026-11-11T08:16:04.0490460Z   win32 5.15.0 (6.4.0 available)
+2026-11-11T08:16:04.0518780Z   xml 7.0.1 (7.1.0 available)
+2026-11-11T08:16:04.0540930Z Got dependencies!
+2026-11-11T08:16:04.0569860Z 23 packages have newer versions incompatible with dependency constraints.
+2026-11-11T08:16:04.0579230Z Try `flutter pub outdated` for more information.
+2026-11-11T08:16:04.3451410Z ##[group]Run xcodebuild -version && flutter --version
+2026-11-11T08:16:04.3451760Z [36;1mxcodebuild -version && flutter --version[0m
+2026-11-11T08:16:04.3484590Z shell: /bin/bash -e {0}
+2026-11-11T08:16:04.3484770Z env:
+2026-11-11T08:16:04.3484910Z   CI: true
+2026-11-11T08:16:04.3485060Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:16:04.3485280Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:16:04.3485480Z ##[endgroup]
+2026-11-11T08:16:04.4514220Z Xcode 26.6
+2026-11-11T08:16:04.4515220Z Build version 17F113
+2026-11-11T08:16:04.6355630Z Flutter 3.47.9 • channel [user-branch] • https://github.com/flutter/flutter.git
+2026-11-11T08:16:04.6411290Z Framework • revision c197ca5199 (13 days ago) • 2026-10-29 10:10:20 -0400
+2026-11-11T08:16:04.6456710Z Engine • hash 9e025265bef30b838c0c1b68cad19decf97048f2 (revision 89c39edfdf) (14 days ago) • 2026-10-27 19:51:20.000Z
+2026-11-11T08:16:04.6491190Z Tools • Dart 3.13.7 • DevTools 2.60.0
+2026-11-11T08:16:04.6557520Z ##[group]Run set -o pipefail
+2026-11-11T08:16:04.6558100Z [36;1mset -o pipefail[0m
+2026-11-11T08:16:04.6558920Z [36;1mflutter build ios --debug --no-codesign --dart-define=ENABLE_AR_SAMPLES=true 2>&1 | tee ios-build.log[0m
+2026-11-11T08:16:04.6624640Z shell: /bin/bash -e {0}
+2026-11-11T08:16:04.6625080Z env:
+2026-11-11T08:16:04.6625380Z   CI: true
+2026-11-11T08:16:04.6625730Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:16:04.6626160Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:16:04.6626550Z ##[endgroup]
+2026-11-11T08:16:04.8383580Z [1/1] iOS SDK
+2026-11-11T08:16:07.3213370Z   ├─ [1/3] ios                                                   2,480ms
+2026-11-11T08:16:13.4762790Z   ├─ [2/3] ios-profile                                           2,016ms
+2026-11-11T08:16:20.1718710Z   └─ [3/3] ios-release                                              3.2s
+2026-11-11T08:16:26.7473160Z Resolving dependencies...
+2026-11-11T08:16:26.8038250Z Downloading packages...
+2026-11-11T08:16:26.8269010Z   code_assets 1.2.1 (2.2.0 available)
+2026-11-11T08:16:26.8269320Z   cupertino_icons 1.0.8 (2.0.0 available)
+2026-11-11T08:16:26.8269620Z   flutter_secure_storage 9.2.4 (11.2.0 available)
+2026-11-11T08:16:26.8269930Z   flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+2026-11-11T08:16:26.8270190Z   flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+2026-11-11T08:16:26.8270550Z   flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+2026-11-11T08:16:26.8270930Z   flutter_secure_storage_web 1.2.1 (2.1.1 available)
+2026-11-11T08:16:26.8271250Z   flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+2026-11-11T08:16:26.8271520Z   flutter_svg 2.3.2 (2.3.3 available)
+2026-11-11T08:16:26.8271700Z   hooks 2.0.2 (2.2.0 available)
+2026-11-11T08:16:26.8271860Z   js 0.6.7 (0.7.2 available)
+2026-11-11T08:16:26.8272070Z   material_color_utilities 0.13.0 (0.13.1 available)
+2026-11-11T08:16:26.8272300Z   meta 1.18.3 (1.19.0 available)
+2026-11-11T08:16:26.8272510Z   objective_c 9.5.0 (9.6.3 available)
+2026-11-11T08:16:26.8272740Z   petitparser 7.0.2 (7.1.0 available)
+2026-11-11T08:16:26.8273000Z   record_use 0.6.0 (1.1.1 available)
+2026-11-11T08:16:26.8273220Z   test_api 0.7.12 (0.7.15 available)
+2026-11-11T08:16:26.8273410Z   vector_graphics 1.2.6 (1.2.7 available)
+2026-11-11T08:16:26.8273610Z   vector_graphics_codec 1.1.13 (1.2.0 available)
+2026-11-11T08:16:26.8273830Z   vector_graphics_compiler 1.3.4 (1.3.5 available)
+2026-11-11T08:16:26.8274040Z   vector_math 2.4.0 (2.4.4 available)
+2026-11-11T08:16:26.8274270Z   win32 5.15.0 (6.4.0 available)
+2026-11-11T08:16:26.8274430Z   xml 7.0.1 (7.1.0 available)
+2026-11-11T08:16:26.8274600Z Got dependencies!
+2026-11-11T08:16:26.8274830Z 23 packages have newer versions incompatible with dependency constraints.
+2026-11-11T08:16:26.8275130Z Try `flutter pub outdated` for more information.
+2026-11-11T08:16:27.1545820Z Warning: Building for device with codesigning disabled. You will have to manually codesign before deploying to device.
+2026-11-11T08:16:42.4751950Z Building com.ottovo.ottovocookerClient for device (ios)...
+2026-11-11T08:16:42.5679960Z The following plugins do not support Swift Package Manager for ios:
+2026-11-11T08:16:42.5751550Z   - flutter_secure_storage
+2026-11-11T08:16:42.5753670Z This will become an error in a future version of Flutter. Please contact the plugin maintainers to request Swift Package Manager adoption.
+2026-11-11T08:16:45.4103990Z Running pod install...                                           1,064ms
+2026-11-11T08:17:29.9689060Z Running Xcode build...                                          
+2026-11-11T08:17:29.9784240Z Xcode build done.                                           44.5s
+2026-11-11T08:17:32.3380970Z ✓ Built build/ios/iphoneos/Runner.app
+2026-11-11T08:17:32.3656700Z ##[group]Run actions/upload-artifact@v4
+2026-11-11T08:17:32.3656980Z with:
+2026-11-11T08:17:32.3657110Z   name: ios-build-log
+2026-11-11T08:17:32.3657320Z   path: client/ios-build.log
+2026-11-11T08:17:32.3657560Z   retention-days: 7
+2026-11-11T08:17:32.3657720Z   if-no-files-found: warn
+2026-11-11T08:17:32.3657870Z   compression-level: 6
+2026-11-11T08:17:32.3658020Z   overwrite: false
+2026-11-11T08:17:32.3658170Z   include-hidden-files: false
+2026-11-11T08:17:32.3658340Z env:
+2026-11-11T08:17:32.3658460Z   CI: true
+2026-11-11T08:17:32.3658610Z   FLUTTER_SUPPRESS_ANALYTICS: true
+2026-11-11T08:17:32.3658780Z   DASH__SUPPRESS_ANALYTICS: true
+2026-11-11T08:17:32.3658940Z ##[endgroup]
+2026-11-11T08:17:32.7460590Z (node:5114) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T08:17:32.7461130Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T08:17:32.7498040Z With the provided path, there will be 1 file uploaded
+2026-11-11T08:17:32.7500240Z Artifact name is valid!
+2026-11-11T08:17:32.7500770Z Root directory input is valid!
+2026-11-11T08:17:32.9870080Z Beginning upload of artifact content to blob storage
+2026-11-11T08:17:32.9989440Z (node:5114) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-11T08:17:33.0378210Z Uploaded bytes 973
+2026-11-11T08:17:33.0552550Z Finished uploading artifact content to blob storage!
+2026-11-11T08:17:33.0553740Z SHA256 digest of uploaded artifact zip is f096c4db2c81daa315bac8b57b84d5169fc72df132de59517ac53bff8bfa9a14
+2026-11-11T08:17:33.0555260Z Finalizing artifact upload
+2026-11-11T08:17:33.4155650Z Artifact ios-build-log.zip successfully finalized. Artifact ID 13839377783
+2026-11-11T08:17:33.4156510Z Artifact ios-build-log has been successfully uploaded! Final size is 973 bytes. Artifact ID is 13839377783
+2026-11-11T08:17:33.4166010Z Artifact download URL: https://github.com/kion20241001-art/OTTOVOCOOKER/actions/runs/42985567549/artifacts/13839377783
+2026-11-11T08:17:33.4386890Z Post job cleanup.
+2026-11-11T08:17:33.5424070Z [command]/opt/homebrew/bin/git version
+2026-11-11T08:17:33.5650830Z git version 2.56.0
+2026-11-11T08:17:33.5669490Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/be80c516-1c8f-455b-b219-87757b4efb24/.gitconfig'
+2026-11-11T08:17:33.5677190Z Temporarily overriding HOME='/Users/runner/work/_temp/be80c516-1c8f-455b-b219-87757b4efb24' before making global git config changes
+2026-11-11T08:17:33.5677750Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T08:17:33.5680850Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OTTOVOCOOKER/OTTOVOCOOKER
+2026-11-11T08:17:33.5802640Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T08:17:33.5880920Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T08:17:33.6896620Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T08:17:33.6982210Z http.https://github.com/.extraheader
+2026-11-11T08:17:33.6991840Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-11T08:17:33.7076380Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T08:17:33.7914290Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T08:17:33.7970280Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T08:17:33.8997980Z Cleaning up orphan processes
+2026-11-11T08:17:34.6250760Z Terminate orphan process: pid (4593) (ibtoold)
+2026-11-11T08:17:34.6937650Z Terminate orphan process: pid (4592) (ibtoold)
+2026-11-11T08:17:35.0420450Z Terminate orphan process: pid (2997) (ibtoold)
+2026-11-11T08:17:35.0843470Z Terminate orphan process: pid (2993) (ibtoold)
+2026-11-11T08:17:35.4031690Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
